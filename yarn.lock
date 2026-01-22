@@ -567,10 +567,10 @@
     "@eslint/core" "^0.15.1"
     levn "^0.4.1"
 
-"@extropysk/payload@^1.0.5":
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/@extropysk/payload/-/payload-1.0.5.tgz#1c88f228382246c23e54e2e606241224d510fac0"
-  integrity sha512-R8zbOGuUl7ch43pseWxpq4Awu9sJN20/LK+5GHb4aq2UX/FQeAhVqjEYjZvNmDFXfCyP4Gkt8gwiNoLnQlsqTw==
+"@extropysk/payload@^1.6.0":
+  version "1.6.0"
+  resolved "https://registry.yarnpkg.com/@extropysk/payload/-/payload-1.6.0.tgz#15e86a16bd8c61daae32cdd1bb9abea740b3fe5f"
+  integrity sha512-mhbH5138H2Nt74Azn4tprQ5MVc+DHQN11Pyo7lA6gSMytkTeEZ/M1bBu1FG294nSBjDtfsS+7I+5IW1ibc8OhA==
   dependencies:
     qs "^6.12.3"
 
@@ -1938,6 +1938,11 @@ cookie-es@^2.0.0:
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/cookie-es/-/cookie-es-2.0.0.tgz#ca6163d7ef8686ea6bbdd551f1de575569c1ed69"
   integrity sha512-RAj4E421UYRgqokKUmotqAwuplYw15qtdXfY+hGzgCJ/MBjCVZcSoHK/kH9kocfjRjcDME7IiDWR/1WX1TM2Pg==
+
+cookie@^1.0.2:
+  version "1.1.1"
+  resolved "https://registry.yarnpkg.com/cookie/-/cookie-1.1.1.tgz#3bb9bdfc82369db9c2f69c93c9c3ceb310c88b3c"
+  integrity sha512-ei8Aos7ja0weRpFzJnEA9UHJ/7XQmqglbRwnf2ATjcB9Wq874VKH9kfjjirM6UhU2/E5fFYadylyhFldcqSidQ==
 
 cross-spawn@^7.0.6:
   version "7.0.6"
@@ -3333,6 +3338,13 @@ undici-types@~7.8.0:
   version "7.8.0"
   resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-7.8.0.tgz#de00b85b710c54122e44fbfd911f8d70174cd294"
   integrity sha512-9UJ2xGDvQ43tYyVMpuHlsgApydB8ZKfVYTsLDhXkFL/6gfkp+U8xTGdh8pMJv1SpZna0zxG1DwsKZsreLbXBxw==
+
+universal-cookie@^8.0.1:
+  version "8.0.1"
+  resolved "https://registry.yarnpkg.com/universal-cookie/-/universal-cookie-8.0.1.tgz#19263fcda6889978a081c610a90fc395eeaeec64"
+  integrity sha512-B6ks9FLLnP1UbPPcveOidfvB9pHjP+wekP2uRYB9YDfKVpvcjKgy1W5Zj+cEXJ9KTPnqOKGfVDQBmn8/YCQfRg==
+  dependencies:
+    cookie "^1.0.2"
 
 unplugin@^2.1.2:
   version "2.3.11"
