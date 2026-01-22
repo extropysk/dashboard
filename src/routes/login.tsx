@@ -1,9 +1,13 @@
+import { createFileRoute, Navigate } from "@tanstack/react-router"
 import { GalleryVerticalEnd } from "lucide-react"
 import { LoginForm } from "@/components/login-form"
-import { Navigate } from "react-router-dom"
 import { useUserQuery } from "@/hooks/user"
 
-export function LoginPage() {
+export const Route = createFileRoute("/login")({
+  component: LoginPage,
+})
+
+function LoginPage() {
   const { data: user } = useUserQuery()
 
   if (user) {

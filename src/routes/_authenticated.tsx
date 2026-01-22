@@ -1,10 +1,14 @@
+import { createFileRoute, Navigate, Outlet } from "@tanstack/react-router"
 import { AppSidebar } from "@/components/app-sidebar"
 import { SiteHeader } from "@/components/site-header"
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar"
 import { useUserQuery } from "@/hooks/user"
-import { Navigate, Outlet } from "react-router-dom"
 
-export default function RootLayout() {
+export const Route = createFileRoute("/_authenticated")({
+  component: AuthenticatedLayout,
+})
+
+function AuthenticatedLayout() {
   const { data: user } = useUserQuery()
 
   if (!user) {
