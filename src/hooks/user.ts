@@ -19,7 +19,8 @@ export const useUserQuery = () => {
       setItem<User>(USER_KEY, user)
       return user
     },
-    initialData: () => getItem<User>(USER_KEY),
+    placeholderData: () => getItem<User>(USER_KEY),
+    staleTime: 5 * 60 * 1000,
   })
 }
 
