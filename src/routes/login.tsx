@@ -1,16 +1,20 @@
 import { createFileRoute, Navigate } from "@tanstack/react-router"
 import { GalleryVerticalEnd } from "lucide-react"
 import { LoginForm } from "@/components/login-form"
-import { useUserQuery } from "@/hooks/user"
+import { useSession } from "@/hooks/user"
 
 export const Route = createFileRoute("/login")({
   component: LoginPage,
 })
 
 function LoginPage() {
-  const { data: user } = useUserQuery()
+  const { data: session, isPending } = useSession()
 
-  if (user) {
+  if (isPending) {
+    return null
+  }
+
+  if (session?.user) {
     return <Navigate to="/" />
   }
 

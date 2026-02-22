@@ -2,16 +2,20 @@ import { createFileRoute, Navigate, Outlet } from "@tanstack/react-router"
 import { AppSidebar } from "@/components/app-sidebar"
 import { SiteHeader } from "@/components/site-header"
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar"
-import { useUserQuery } from "@/hooks/user"
+import { useSession } from "@/hooks/user"
 
 export const Route = createFileRoute("/_authenticated")({
   component: AuthenticatedLayout,
 })
 
 function AuthenticatedLayout() {
-  const { data: user } = useUserQuery()
+  const { data: session, isPending } = useSession()
 
-  if (!user) {
+  if (isPending) {
+    return null
+  }
+
+  if (!session?.user) {
     return <Navigate to="/login" />
   }
 

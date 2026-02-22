@@ -31,10 +31,8 @@ Navigation uses `Navigate` component and `Link` from `@tanstack/react-router`.
 
 ### API & Authentication
 
-- Backend client: `@extropysk/payload` configured in `src/lib/utils/payload.ts`
-- Environment variable: `VITE_PAYLOAD_BASE_URL`
-- Auth hooks in `src/hooks/user.ts`: `useUserQuery`, `useLoginMutation`, `useLogoutMutation`
-- Session cached in sessionStorage (`src/lib/utils/storage.ts`)
+- Auth client: `better-auth` configured in `src/lib/auth-client.ts` (server at `http://localhost:3000`)
+- Auth hooks in `src/hooks/user.ts`: `useSession`, `useLoginMutation`, `useLogoutMutation`
 
 ### State Management
 
